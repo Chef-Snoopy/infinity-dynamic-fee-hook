@@ -15,6 +15,9 @@ fs_permissions = [
 ]
 evm_version = 'cancun'
 
+[rpc_endpoints]
+bsc = "https://bsc-dataseed.binance.org"
+
 [fuzz]
 runs = 1000 # change this for higher number of fuzz/invariant locally
 
